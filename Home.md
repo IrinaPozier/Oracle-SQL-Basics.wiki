@@ -35,7 +35,7 @@ All of the above.
 10.
 True or false: SQL*Plus is a GUI tool.
 False
-Module 2 Quiz
+****Module 2 Quiz****
 1.
 Which of the following are DML commands?
 update
